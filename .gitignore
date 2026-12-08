@@ -1,7 +1,5 @@
+# Generated data files (recreate with generate_data.py)
+*.csv
+
 # Database files
 *.db
-
-# Generated data files (recreate with generate_data.py)
-users.csv
-transactions.csv
-experiment.csv
