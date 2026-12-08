@@ -16,7 +16,6 @@ JOIN users u ON t.user_id = u.user_id
 WHERE t.txn_date < u.signup_date;
 
 -- Create clean_transactions: keep only transactions dated on or after signup
--- (run in the notebook with pd.read_sql + to_sql, the equivalent SQL is shown here)
 CREATE TABLE clean_transactions AS
 SELECT t.*
 FROM transactions t
